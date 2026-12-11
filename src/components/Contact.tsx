@@ -88,7 +88,7 @@ export default function Contact() {
                         Telefon
                       </p>
                       <a
-                        href="tel:+420606050530"
+                        href="tel:+420603173049"
                         className="text-sm sm:text-base text-skoda-dynamic-blue hover:underline font-medium"
                       >
                         +420 603 173 049

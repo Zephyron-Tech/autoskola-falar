@@ -13,7 +13,6 @@
   --color-skoda-dynamic-blue: var(--skoda-dynamic-blue);
   --color-blue-hover: var(--blue-hover);
   --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
 }
 
 @media (prefers-color-scheme: dark) {
