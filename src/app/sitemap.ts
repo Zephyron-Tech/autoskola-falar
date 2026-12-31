@@ -1,6 +1,6 @@
 import { MetadataRoute } from 'next'
 
-const LAST_MODIFIED = new Date('2026-12-11')
+const LAST_MODIFIED = new Date('2026-12-31')
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.autoskola-falar.cz' 

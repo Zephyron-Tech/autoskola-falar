@@ -8,7 +8,7 @@ const geistSans = Geist({
 });
 
 const siteUrl = "https://www.autoskola-falar.cz";
-const title = "Autoškola Vimperk – Stanislav Falář | Řidičský průkaz sk. B a L17";
+const title = "Autoškola Vimperk | Falář – skupina B a L17";
 const description =
   "Autoškola Falář ve Vimperku – individuální výuka řízení pro skupinu B a L17 (řízení od 17 let). Zkušený instruktor, moderní vůz, výuka i pro Prachatice a Volary.";
 
@@ -43,12 +43,14 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "DrivingSchool",
   name: "Autoškola Falář",
+  alternateName: "Autoškola Falář Vimperk",
   url: siteUrl,
   image: `${siteUrl}/og.jpg`,
   telephone: "+420603173049",
   email: "info@autoskola-falar.cz",
   founder: { "@type": "Person", name: "Stanislav Falář" },
   taxID: "01293729",
+  sameAs: ["https://www.instagram.com/autoskolahf/"],
   address: {
     "@type": "PostalAddress",
     streetAddress: "1. máje 200",

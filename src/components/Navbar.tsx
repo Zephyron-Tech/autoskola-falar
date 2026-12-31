@@ -66,11 +66,11 @@ export default function Navbar() {
                 className="block transition-all duration-300 hover:scale-105 active:scale-95 rounded-lg p-1 cursor-pointer"
                 onClick={() => setIsMenuOpen(false)}
               >
-                <h1
-                  className={`text-xl sm:text-2xl font-bold transition-colors duration-300 ${textColor}`}
+                <span
+                  className={`block text-xl sm:text-2xl font-bold transition-colors duration-300 ${textColor}`}
                 >
                   Autoškola Falář
-                </h1>
+                </span>
               </Link>
             </div>
 

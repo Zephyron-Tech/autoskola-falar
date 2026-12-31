@@ -27,7 +27,7 @@ export default function Hero() {
           <h1 className="font-display font-bold text-white mb-4 sm:mb-6 tracking-tight leading-none">
             <span className="block text-5xl sm:text-6xl md:text-7xl lg:text-8xl mb-1 sm:mb-2">
               AUTOŠKOLA
-            </span>
+            </span>{" "}
             <span className="block text-5xl sm:text-6xl md:text-7xl lg:text-8xl text-skoda-dynamic-blue">
               VIMPERK
             </span>
