@@ -222,7 +222,7 @@ export default function Navbar() {
               </a>
 
               <a
-                href="https://www.instagram.com/autoskola_falar/"
+                href="https://www.instagram.com/autoskolahf/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className={`p-3 rounded-lg border border-white/10 transition-all duration-300 hover:scale-105 ${textColor} ${hoverBg}`}

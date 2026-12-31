@@ -195,7 +195,7 @@ export default function Contact() {
 
                 <div className="mt-6 p-4 bg-blue-50 rounded-lg border-l-4 border-skoda-dynamic-blue">
                   <p className="text-sm text-gray-700">
-                    <span className="font-semibold"> Doporučejeme </span>
+                    <span className="font-semibold"> Doporučujeme </span>
                     si předem domluvit schůzku telefonicky.
                   </p>
                 </div>
